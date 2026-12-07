@@ -1,5 +1,10 @@
 Base Docker Image Changelog
 
+## <small>1.6.3 (2026-12-07)</small>
+
+* chore(deps): update all non-major dependencies (#68) ([077214c](https://github.com/autonomouslogic/base-image/commit/077214c)), closes [#68](https://github.com/autonomouslogic/base-image/issues/68)
+* chore(deps): update dependency java to v25.0.5+100000002.0.lts (#67) ([cb81ea4](https://github.com/autonomouslogic/base-image/commit/cb81ea4)), closes [#67](https://github.com/autonomouslogic/base-image/issues/67)
+
 ## <small>1.6.2 (2026-11-26)</small>
 
 * chore(deps): update ghcr.io/containerbase/base docker tag to v15 (#66) ([078ad87](https://github.com/autonomouslogic/base-image/commit/078ad87)), closes [#66](https://github.com/autonomouslogic/base-image/issues/66)
