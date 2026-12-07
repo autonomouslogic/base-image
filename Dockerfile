@@ -1,4 +1,4 @@
-FROM ghcr.io/containerbase/base:15.0.1
+FROM ghcr.io/containerbase/base:15.1.14
 
 LABEL name="base-image" \
   maintainer="Kenneth Jørgensen <kenneth@autonomouslogic.com>" \
@@ -10,16 +10,16 @@ LABEL name="base-image" \
 WORKDIR /usr/src/build
 
 # renovate: datasource=github-tags lookupName=git/git
-RUN install-tool git v2.56.0
+RUN install-tool git v2.56.1
 
 # renovate: datasource=docker versioning=docker
-RUN install-tool node 26.13.0
+RUN install-tool node 26.14.0
 
 # renovate: datasource=npm
 RUN install-tool yarn 1.22.22
 
 # renovate: datasource=docker versioning=docker
-RUN install-tool docker 29.9.2
+RUN install-tool docker 29.10.1
 COPY --from=docker/buildx-bin /buildx /usr/libexec/docker/cli-plugins/docker-buildx
 RUN docker buildx install
 
@@ -27,10 +27,10 @@ RUN docker buildx install
 RUN install-tool java 25.0.5+100000002.0.LTS
 
 # renovate: datasource=gradle-version versioning=gradle
-RUN install-tool gradle 9.8.2
+RUN install-tool gradle 9.9.3
 
 # renovate: datasource=maven lookupName=org.apache.maven:maven
-RUN install-tool maven 3.10.0
+RUN install-tool maven 3.10.2
 
 # renovate: datasource=python-version
 RUN install-tool python 3.15.2
@@ -54,7 +54,7 @@ RUN apt-get update && \
     && apt-get clean autoclean && rm -rf /var/lib/apt/lists/*
 
 # renovate: datasource=github-releases depName=rust-lang/rust
-ARG RUST_VERSION=1.99.1
+ARG RUST_VERSION=1.100.1
 ENV CARGO_HOME=/usr/local/cargo
 ENV RUSTUP_HOME=/usr/local/rustup
 ENV PATH=/usr/local/cargo/bin:$PATH
@@ -72,7 +72,7 @@ RUN rustup component add rustfmt && \
     chmod -R a+rwX /usr/local/cargo
 
 # renovate: datasource=docker lookupName=hashicorp/terraform versioning=docker
-RUN install-tool terraform 1.17.1
+RUN install-tool terraform 1.17.3
 
 WORKDIR /usr/src/app
 RUN git config --global --add safe.directory /usr/src/app
