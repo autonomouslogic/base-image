@@ -1,5 +1,9 @@
 Base Docker Image Changelog
 
+## <small>1.6.4 (2026-12-08)</small>
+
+* chore(deps): update ghcr.io/containerbase/base docker tag to v15.1.19 (#69) ([32cc0aa](https://github.com/autonomouslogic/base-image/commit/32cc0aa)), closes [#69](https://github.com/autonomouslogic/base-image/issues/69)
+
 ## <small>1.6.3 (2026-12-07)</small>
 
 * chore(deps): update all non-major dependencies (#68) ([077214c](https://github.com/autonomouslogic/base-image/commit/077214c)), closes [#68](https://github.com/autonomouslogic/base-image/issues/68)
