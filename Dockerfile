@@ -1,4 +1,4 @@
-FROM ghcr.io/containerbase/base:15.1.14
+FROM ghcr.io/containerbase/base:15.1.19
 
 LABEL name="base-image" \
   maintainer="Kenneth Jørgensen <kenneth@autonomouslogic.com>" \
